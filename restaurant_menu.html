@@ -1,0 +1,66 @@
+<!-- <> -->
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Rest-aurant</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <img id="header-img" src="https://thumbs.dreamstime.com/b/bubble-tea-shop-interior-trendy-beverage-store-vector-design-generative-ai-vibrant-illustration-capturing-atmosphere-403647446.jpg" width=300>
+      <h1>REST-aurant</h1>
+      <nav>
+        <div id="nav">
+          <h2><a href="#menu">MENU</a></h2> <h2><a href="#order-form">ORDER-FORM</a></h2>
+        </div>
+      </nav>
+      </header>
+      <main>
+        <section id="menu">
+          <h2>MENU</h2>
+          <article>
+            <figure><img src="https://i.pinimg.com/564x/83/2e/87/832e87f44ccbc3525130f503d6031fea.jpg" width=150 alt="alt text"><figcaption>Classic</figcaption></figure>
+            <h3>CLASSIC BUBBLE TEA</h3>
+            <p>Classic bubble tea</p>
+            <p><i>Price: $60</i></p>
+          </article>
+          <article>
+            <figure><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS56DDg_t6SlgPWXe81zrQ-ITxUKRw-n_h09IYoJsMhoqwKKgYpZuuT61S12S1zoX36AWo&usqp=CAU" width=100 alt="alt text"><figcaption>Dreamy</figcaption></figure>
+            <h3>DREAMY</h3>
+            <p>Dreamy bubble tea</p>
+            <p><i>Price: $100</i></p>
+          </article>
+          <article>
+            <figure><img src="https://www.pngitem.com/pimgs/m/160-1601809_bubble-tea-pixel-art-hd-png-download.png" width=100 alt="alt text"><figcaption>Pink</figcaption></figure>
+            <h3>PINK</h3>
+            <p>Pink bubble tea</p>
+            <p><i>Price: $120</i></p>
+          </article>
+        </section>
+
+        <section id="order-form">
+          <h2>PLACE ORDER</h2>
+          <form>
+            <label for="product-1">Classic: <input id="product-1" type="number" min="0" max="10"></label>
+            <label for="product-2">Dreamy: <input id="product-2" type="number" min="0" max="10"></label>
+            <label for="product-3">Pink: <input id="product-3" type="number" min="0" max="10"></label>
+            <br><br>
+            Add-ons:<br>
+            <label><input type="checkbox" name="add-ons"> Cream +$10</label>
+            <label><input type="checkbox" name="add-ons"> Chocolate +$10</label>
+            <label><input type="checkbox" name="add-ons"> Vanilla powder +$10</label>
+            <br><br>
+            <label>Comments: <textarea maxlength="250"></textarea></label>
+            <br><br>
+            <input type="submit" value="Go To Checkout">
+          </form>
+        </section>
+      </main>
+      <footer>
+        <p>Made with <i>love</i> by <b>Lei</b></p>
+      </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
